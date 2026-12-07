@@ -1,0 +1,6 @@
+{
+  "name": "Edith",
+  "description": "Free dark-mode AI voice assistant with Hindi, English & Hinglish wake-word recognition, Gemini Flash brain, ElevenLabs multilingual TTS, and live camera vision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
